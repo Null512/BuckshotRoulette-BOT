@@ -1,3 +1,6 @@
+Built and tested against the Steam Linux build dated 2026-04-09
+Made by Claude Sonnet 5.5
+
 Buckshot Roulette bot (Linux, native Steam build)
 
 SETUP (once, and again after updating the files)
