@@ -12,8 +12,6 @@ RUNNING
   python3 bot_driver.py --goal die        achievement 1: at $1,000,000+ say Yes, then lose on purpose
   python3 bot_driver.py --goal cashout    achievement 2: stop at the first score above $1,000,000 (cash out)
   Start the game from the menu yourself; the bot takes over once the table scene loads.
-  The bot STOPS by itself when it reaches the goal. Do "die" first: after it dies the game is back at the start
-  and you can immediately run the cashout goal. Cashing out plays the ending, so do that one last.
 
 LEADERBOARD
   Dying (--goal die) never touches the Steam leaderboard. Cashing out does: when the briefcase lid is opened the
